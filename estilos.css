@@ -1,0 +1,57 @@
+body{
+    display: grid;
+    grid-template-rows: auto auto auto;
+    font-family: Arial, Helvetica, sans-serif
+}
+.navegacion{
+    display: flex;
+    background-color: rgb(66, 63, 63);
+    color: white;
+    justify-content: center;
+}
+.nav{
+    padding: 5px;
+    margin-inline: 8px;
+
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+
+
+.contenido{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    color: white;
+    background-color: rgb(9, 142, 9);
+    font-size: 15
+    
+}
+
+
+.main{
+    display: flex;
+    color: black;
+    background-color: white;
+    justify-content: center;
+    padding: 20px
+
+}
+.item{
+    flex: 3;
+    margin-inline: 5px;
+    border-radius: 2px;
+    background-color: rgb(236, 236, 236);
+    padding: 10px;
+    
+}
+footer{
+    display: flex;
+    flex: 1;
+    background-color: rgb(66, 63, 63);
+    color: white;
+    justify-content: center;
+
+}
